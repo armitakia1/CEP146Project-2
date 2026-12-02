@@ -20,7 +20,7 @@ Research contributions from the project members:
 
 [View All Sources](sources/)
 
-- [How AI is being adopted in schools]()
+- [How AI is being adopted in schools](https://github.com/armitakia1/CEP146Project-2/blob/research-ai-adoption/SOURCES.md)
 - [How AI can support student learning]()
 - [The ramifications of AI in education]()
 - [How schools can set boundaries for AI use]()
