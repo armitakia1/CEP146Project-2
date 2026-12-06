@@ -28,6 +28,8 @@ The authors suggested that **teachers could help students interpret and apply AI
 
 <img width="1366" height="1239" alt="image" src="https://github.com/user-attachments/assets/437eb276-dd34-4656-8d5a-48ad1c29ff3c" />
 
+_The authors suggest combining AI feedback with teacher guidance._
+
 
 ## Why Working Through Challenges Matters
 
