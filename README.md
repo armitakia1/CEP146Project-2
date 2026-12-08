@@ -10,7 +10,7 @@ This CEP146 project explores how artificial intelligence is changing education. 
 | Name                        | Student ID | Research                            | Role|
 |-----------------------------|------------|------------------------------------|------|
 |Merveille Solène Socko Damba | 116470261  | How AI is being adopted in schools |  |
-|Natalia Rodriguez Bogota| 113986269  | How AI can support student learning| Slide Coordinator |
+|Natalia Rodriguez Bogota| 113986269  | How AI can support student learning| Slide Coordinator & Video Editor|
 |Armita Kiashemshaki| 039751144  | The ramifications of AI in education|  |
 |Sepanta Jazdarrehe | 112488267  |How schools can set boundaries for AI use|  |
 
