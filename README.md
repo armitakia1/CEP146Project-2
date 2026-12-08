@@ -21,7 +21,7 @@ This CEP146 project explores how artificial intelligence is changing education. 
 
 Research contributions from the project members:
 
-- [How AI is being adopted in schools](https://github.com/armitakia1/CEP146Project-2/blob/research-ai-adoption/README.md)
+- [How AI is being adopted in schools]([https://github.com/armitakia1/CEP146Project-2/blob/research-ai-adoption/README.md](https://github.com/armitakia1/CEP146Project-2/blob/research-ai-adoption/ai-adoption-research.md))
 - [How AI can support student learning]()
 - [The ramifications of AI in education]()
 - [How schools can set boundaries for AI use]()
