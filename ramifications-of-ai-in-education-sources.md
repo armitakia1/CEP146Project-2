@@ -2,6 +2,7 @@ Adarlo, S. (2026, January 17). New Study finds ai in schools is undermining kids
 
 
 BBC. (2026, September 4). New York mayor bans AI for school children for this school year. BBC Newsround. https://www.bbc.co.uk/newsround/articles/crm932vwdg1o 
+
 Chabba, S. (2026, September 3). New York City imposes year-long AI ban for younger students. dw.com. https://www.dw.com/en/us-new-york-city-mayor-mamdani-announces-ban-on-ai-for-younger-students/a-78815448 
 
 
