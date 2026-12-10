@@ -27,7 +27,7 @@ Essay quality improved from the initial to the revised drafts in all three group
 The authors suggested that **teachers could help students interpret and apply AI-generated feedback**. This was a recommendation for combining teacher guidance with AI feedback. The experiment compared the two sources of feedback separately.
 
 <img width="1366" height="1239" alt="image" src="https://github.com/user-attachments/assets/437eb276-dd34-4656-8d5a-48ad1c29ff3c" />
-*Source: Farrokhnia et al. (2026), Figure 1, “[Study procedure](https://link.springer.com/article/10.1186/s41239-026-00579-9#Fig1).”*
+**Source: Farrokhnia et al. (2026), Figure 1, “[Study procedure](https://link.springer.com/article/10.1186/s41239-026-00579-9#Fig1).”**
 
 _The authors suggest combining AI feedback with teacher guidance._
 
