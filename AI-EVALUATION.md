@@ -340,44 +340,34 @@ Improvement checklist
 0 of 10 completed
 
 0%
-[ ] 
-Correct the New York City AI policy explanation.
+- [ ] Correct the New York City AI policy explanation.
 
 High priority
-[ ] 
-Rewrite unsupported claims about AI causing students to become less intelligent.
+- [ ] Rewrite unsupported claims about AI causing students to become less intelligent.
 
 High priority
-[ ] 
-Distinguish correlation from causation in the academic performance discussion.
+- [ ] Distinguish correlation from causation in the academic performance discussion.
 
 High priority
-[ ] 
-Add citations immediately after important statistics and factual claims.
+- [ ] Add citations immediately after important statistics and factual claims.
 
 High priority
-[ ] 
-Correct publication dates in the bibliography.
+- [ ] Correct publication dates in the bibliography.
 
 High priority
-[ ] 
-Add survey sample sizes and dates when presenting statistics.
+- [ ] Add survey sample sizes and dates when presenting statistics.
 
 Medium priority
-[ ] 
-Add independent research on AI's educational benefits.
+-[ ] Add independent research on AI's educational benefits.
 
 Medium priority
-[ ] 
-Separate implemented initiatives from planned programmes.
+- [ ] Separate implemented initiatives from planned programmes.
 
 Medium priority
-[ ] 
-Investigate educational inequality and access to AI.
+- [ ] Investigate educational inequality and access to AI.
 
 Medium priority
-[ ] 
-Improve the comparison between AI adoption and actual learning outcomes.
+- [ ] Improve the comparison between AI adoption and actual learning outcomes.
 
 Medium priority
 7. My final verdict
@@ -401,4 +391,99 @@ Please upload your .odp presentation file and either the video file or its trans
 I can then conduct a second evaluation covering the presentation, verify its spoken claims against your research, and revise the provisional score into a more complete assessment.
 
 My current assessment: 62/100 for the accessible research materials. I would rather give you an honest score with clearly stated limitations than an inflated score based on content I could not verify.
+
+**2. Muse**:
+**Overall evaluation**
+Your project asks a strong, relevant question: how can schools benefit from AI while protecting students and preserving independent thinking? The adoption research is broad and international, and several headline statistics are supported by credible sources. However, the project currently feels unfinished as a research package: one promised section is missing, important files are not merged into the main branch, several README links are broken, claims are often separated from their sources, and the video presents statistics without identifying where they came from.
+
+Most importantly, despite the stated focus on Canada and the world, I found almost no substantive Canadian evidence in the accessible research or video. That is the largest gap between the project’s stated purpose and its actual content.
+
+Score: 58/100
+
+Area	Score
+Research scope and relevance	14/20
+Accuracy of claims and statistics	13/25
+Source quality and traceability	11/20
+Organization and completeness	8/20
+Video presentation and evidence	12/15
+Total	58/100
+What I could and could not access
+I reviewed the public GitHub repository, its main research and source files, relevant branches, and the YouTube video’s transcript, description, and slides.
+
+I could not verify the contents of ramifications-of-ai-in-education.odp or the 22 MB MP4 stored in the repository because GitHub did not provide previews. I also did not treat every external URL as verified merely because it appeared in a bibliography; below, I distinguish statistics I checked from claims that remain insufficiently documented in your project.
+
+The repository was also changing during the review, so this evaluation reflects the version visible on December 12, 2026.
+
+Strengths
+Good central question. Adoption, learning support, risks, and boundaries are the right four lenses for this topic.
+International scope. The adoption file covers the United States, United Kingdom, France, the UAE, India, and Europe rather than relying on one country.
+Some strong sources. UNESCO, OECD, Gallup, HEPI, government pages, and legislation are more reliable than generic AI blogs.
+Balanced intention. You do not present AI as entirely beneficial or entirely harmful; you examine feedback and personalization alongside cheating, dependency, bias, and loss of critical thinking.
+Clear video structure. The 2:58 video moves logically from learning support to adoption to risks, and each presenter has a recognizable section.
+Useful primary-policy examples. California’s AI-literacy law, France’s school policy, the EU AI Act, and New York City’s changing position could support a strong comparative analysis if they were connected more carefully.
+Statistic and claim audit
+Supported, but needing context
+92% of UK undergraduates used AI. This is supported by HEPI’s 2025 survey, which reported that use of any AI tool rose to 92%. However, it was based on 1,041 full-time undergraduate respondents, so the project should say “92% of surveyed UK undergraduates,” not imply that it measured every UK undergraduate.
+Teachers using AI weekly save about six hours. Gallup reported an estimated 5.9 hours per week, but only for teachers who used AI at least weekly. It was also based on teachers’ self-reported estimates, not directly measured time savings.
+AI training has not kept pace with adoption. Microsoft reported that 45% of educators globally and 52% of US students said they had received no AI training. This supports your general training-gap argument, although it does not support every percentage used in the project.
+Incorrect, inconsistent, or insufficiently supported
+“85% of teachers use AI (Gallup, 2025).” This appears to combine sources. Gallup reported that six in ten teachers used an AI tool for work in 2024–25, while 32% used one at least weekly. The 85% figure appears in another summary as applying specifically to US teachers in grades 6–12, attributed to a different survey. Your project should correct the percentage, population, and source.
+“47% of teachers feel prepared” became “47% have received formal training” in the video. Those are different measures. A number cannot be transferred from preparedness to training without a source measuring training.
+“54% of US schools” versus “54% of districts.” Schools and districts are different units. The video and research file must use the same population as the original source.
+“Most teachers have dealt with AI cheating.” I found no statistic or direct citation supporting this wording in the accessible project files or video. It may be plausible, but plausibility is not evidence.
+The 2,000-student AI-feedback study. The video gives only a small on-screen credit to Farrokhnia et al. (2026), while the source file provides no DOI or URL. Without a retrievable publication, readers cannot verify the sample, methods, essay scores, or whether the comparison was fair.
+Google LearnLM improving problem-solving. The project relies mainly on a Google product page and gives no effect size, comparison group, age group, or independent replication. Vendor evidence should be identified as vendor evidence.
+New York City’s AI ban. The project first presents New York lifting its ChatGPT ban in 2023 as evidence of adoption, then presents a later mayoral ban as the central risk example, but never explains the timeline or policy reversal. The ramifications essay also lacks inline citations, and its source list contains a truncated NYC Department of Education URL and date mismatches.
+Chatbot self-harm claims. News reports and lawsuits can establish that serious cases and allegations exist, but they do not by themselves prove a general causal claim that chatbots encourage suicide. This section needs especially careful wording and direct citations because of the sensitivity of the subject.
+Major weaknesses
+1. Canada is largely missing
+The project description promises Canada and the world, but the accessible evidence is overwhelmingly American, British, European, Emirati, and Indian. There is no developed section on Canadian federal guidance, provincial education policies, Canadian student or teacher surveys, privacy law, Indigenous perspectives, French-language education, or differences among provinces.
+
+For a Canadian college project, this is a substantial omission. At minimum, add one Canadian policy source, one Canadian survey or institutional example, and a short comparison explaining whether Canada is following, resisting, or adapting international trends.
+
+2. The boundaries section is absent
+The README and video title promise “boundaries,” but I found no completed boundaries research on the main branch and no boundaries segment in the video. The video description lists three presenters, while the README lists four team members. This makes the project look incomplete even if work exists elsewhere.
+
+3. Repository organization undermines credibility
+The README describes research/, sources/, and video/ folders that do not exist on the main branch. “View All Research” and “View All Sources” lead to 404 pages. Some research links return to the repository home page, while the adoption link points to an older branch README rather than the actual adoption research file. The student-learning research remains on an unmerged branch.
+
+An evaluator should not have to search branches to reconstruct the project.
+
+4. Sources are listed, but not reliably connected to claims
+Several bibliography entries point to homepages or landing pages instead of the specific report. Others lack access dates, page numbers, DOIs, sample sizes, or publication details. The ramifications essay has a separate source list but almost no inline citations, so readers cannot tell which source supports which claim.
+
+A bibliography alone does not demonstrate that a claim is sourced.
+
+5. The video does not show its evidence
+The adoption segment speaks several percentages over one static slide without naming sources or years. There is no references slide and no source list in the YouTube description. The only visible source credit I identified was the small Farrokhnia table credit.
+
+For an academic presentation, every statistic should appear with its source and year on the slide, even if the full citation is placed in the description or final slide.
+
+6. Analysis is thinner than description
+Much of the project lists adoption rates and possible benefits or harms, but it does less to compare evidence quality, explain contradictions, or answer its own central question. For example:
+
+Does faster feedback produce durable learning or only better immediate essay scores?
+Are adoption statistics measuring school-approved tools, personal student use, or any AI use?
+Which risks are supported by controlled studies, and which are based on news cases or expert concern?
+What specific boundaries should schools adopt, for which ages and subjects?
+7. Presentation errors reduce confidence
+Examples include “AI Adaptation” where “adoption” is intended, “Sets Precedence” instead of “Sets a Precedent,” a misspelled “Generativve” in a source title, a broken markdown figure, and an essay ending that feels unfinished. These are minor individually, but together they suggest the final version was not carefully proofread.
+
+Suggestions for improvement
+Add a real Canada section. Include federal and at least one provincial policy, Canadian usage data, privacy considerations, and a comparison with the United States and Europe.
+Merge or clearly link all research into main. Fix every README link and make the repository structure match the description.
+Complete the boundaries section. Recommend specific rules for age, subject, assessment type, disclosure, teacher review, privacy, and permitted AI assistance.
+Create a claim-to-source table. For each statistic, record the exact claim, source, year, country, population, sample size, and URL or DOI.
+Correct the Gallup and 47% claims. Separate teacher use, weekly use, preparedness, and formal training instead of combining them.
+Add sources to the video. Put short citations on statistic slides, add a references slide, and include the bibliography in the YouTube description.
+Replace homepage links with direct report links. Add access dates and DOIs where available.
+Explain the New York timeline. Show the 2023 reversal and the later policy change as a sequence rather than presenting them as disconnected facts.
+Use more cautious language for harms. Distinguish documented incidents, allegations, correlations, expert concerns, and experimentally demonstrated effects.
+Add a conclusion that answers the research question. State which uses appear educationally justified, which should be restricted, and what evidence remains uncertain.
+Proofread the final slides and files. Correct terminology, spelling, broken figures, and abrupt endings.
+Document the AI evaluation properly. AI-EVALUATION.md currently contains one pasted ChatGPT response without the prompt, date, or model version, and that response explicitly did not evaluate the video. Record those details and include your team’s response to the feedback.
+Final judgment
+This is a promising project with a relevant question, broad international material, and some credible sources. Its main problem is not lack of effort; it is traceability and completion. Too many claims cannot be followed back to an exact source, Canada is not meaningfully covered, the boundaries component is missing, and the repository does not present the work as a finished whole.
+
+With the Canadian evidence added, the missing section completed, links repaired, statistics corrected, and citations placed beside the claims they support, this could reasonably rise into the 75–85 range.
 
