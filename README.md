@@ -48,5 +48,5 @@ Research contributions from the project members:
 
 - `research/` - Research documents
 - `sources/` - References and citations
-- `video/` - Video recordings and presentation materials
+- `videos/` - Video recordings and presentation materials
 - `extras/` - Any extra material 
